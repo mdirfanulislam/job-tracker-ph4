@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!---- Tailwind CSS cdn! ---->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Daisy UI cdn! -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style/style.css">
+
+    <title>Job Application Tracker</title>
+</head>
+
+<body class="min-h-screen p-8 bg-[#f7f8fa]">
+
+    <div class="max-w-5xl mx-auto">
+
+        <!-- Title -->
+        <h1 class="text-3xl font-bold text-[#0b2e6b] mb-6">Job Application Tracker</h1>
+
+        <!-- Stats -->
+        <div class="grid grid-cols-3 gap-4 mb-6">
+            <div class="bg-white rounded-xl p-5 shadow-sm">
+                <div class="text-sm text-gray-500 mb-1">Total</div>
+                <div class="text-3xl font-bold text-[#0b2e6b]">8</div>
+            </div>
+            <div class="bg-white rounded-xl p-5 shadow-sm">
+                <div class="text-sm text-gray-500 mb-1">Interview</div>
+                <div class="text-3xl font-bold text-emerald-500">0</div>
+            </div>
+            <div class="bg-white rounded-xl p-5 shadow-sm">
+                <div class="text-sm text-gray-500 mb-1">Rejected</div>
+                <div class="text-3xl font-bold text-red-500">0</div>
+            </div>
+        </div>
+
+        <hr class="border-gray-200 mb-6">
+
+        <!-- Available Jobs Panel -->
+        <div class="grid gap-3">
+            <div class="flex items-center justify-between px-6 py-4">
+                <h2 class="text-lg font-bold text-[#0b2e6b]">Available Jobs</h2>
+                <span class="text-sm text-gray-400">8 jobs</span>
+            </div>
+
+            <!-- Tabs -->
+            <div class="px-6 pb-4">
+                <div class="inline-flex rounded-lg gap-2">
+                    <button
+                        class="btn btn-sm bg-blue-600 hover:bg-blue-600 text-white border-none rounded-lg px-5 font-medium">All</button>
+                    <button
+                        class="btn btn-sm bg-[#F1F2F4] text-gray-500 border border-gray-200 rounded-lg px-5 font-medium">Interview</button>
+                    <button
+                        class="btn btn-sm bg-[#F1F2F4] text-gray-500 border border-gray-200 rounded-lg px-5 font-medium">Rejected</button>
+                </div>
+            </div>
+
+            <!-- ------------------------------------- -->
+            <!-- No jobs available -->
+            <div class="hidden bg-white px-6 py-12 place-items-center rounded-xl shadow-sm mx-auto w-full">
+                <img src="jobs.png" alt="No jobs available" class=" mb-6">
+                <h1 class="text-[24px] font-semibold text-gray-900 mb-2">No jobs available</h1>
+                <p class="text-sm text-gray-500">Check back soon for new job opportunities</p>
+            </div>
+
+
+            <!-- ------------------------------------- -->
+            <!-- Job Cards -->
+            <div class="grid gap-5">
+                <!-- ------------------------------------- -->
+                <!-- Job Card 1 -->
+                <div class="bg-white px-6 py-6 rounded-xl shadow-sm">
+                    <div class="flex items-start justify-between">
+                        <div class="flex-1">
+                            <h3 class="text-lg font-bold text-[#0b2e6b]">Mobile First Corp</h3>
+                            <p class="text-gray-500 mb-2">React Native Developer</p>
+                            <p class="text-sm text-gray-400 mb-3">Remote &nbsp;•&nbsp; Full-time &nbsp;•&nbsp; $130,000
+                                -
+                                $175,000</p>
+                            <span
+                                class="inline-block bg-indigo-50 text-indigo-900 text-xs font-semibold px-3 py-1.5 rounded-sm mb-3">NOT
+                                APPLIED</span>
+                            <p class="text-sm text-gray-600 mb-4">Build cross-platform mobile applications using React
+                                Native. Work on products used by millions of users worldwide.</p>
+                            <div class="flex gap-3">
+                                <button
+                                    class="btn btn-sm bg-white border-emerald-400 text-emerald-500 rounded-sm font-semibold">INTERVIEW</button>
+                                <button
+                                    class="btn btn-sm bg-white border-red-400 text-red-500 rounded-sm font-semibold">REJECTED</button>
+                            </div>
+                        </div>
+
+                        <button
+                            class="p-2 text-[#080808]/70 hover:text-red-500 hover:bg-red-50 rounded-lg cursor-pointer">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+
+                    </div>
+                </div>
+
+                <!-- ------------------------------------- -->
+                <!-- Job Card 2 -->
+                <div class="bg-white px-6 py-6  rounded-xl shadow-sm">
+                    <div class="flex items-start justify-between">
+                        <div class="flex-1">
+                            <h3 class="text-lg font-bold text-[#0b2e6b]">WebFlow Agency</h3>
+                            <p class="text-gray-500 mb-2">Web Designer &amp; Developer</p>
+                            <p class="text-sm text-gray-400 mb-3">Los Angeles, CA &nbsp;•&nbsp; Part-time &nbsp;•&nbsp;
+                                $80,000 - $120,000</p>
+                            <span
+                                class="inline-block bg-indigo-50 text-indigo-900 text-xs font-semibold px-3 py-1.5 rounded-sm mb-3">NOT
+                                APPLIED</span>
+                            <p class="text-sm text-gray-600 mb-4">Create stunning web experiences for high-profile
+                                clients.
+                                Must have portfolio and experience with modern web design trends.</p>
+                            <div class="flex gap-3">
+                                <button
+                                    class="btn btn-sm bg-white border-emerald-400 text-emerald-500 rounded-sm font-semibold">INTERVIEW</button>
+                                <button
+                                    class="btn btn-sm bg-white border-red-400 text-red-500 rounded-sm font-semibold">REJECTED</button>
+                            </div>
+                        </div>
+
+                        <button
+                            class="p-2 text-[#080808]/70 hover:text-red-500 hover:bg-red-50 rounded-lg cursor-pointer">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+
+                    </div>
+                </div>
+                <!-- ------------------------------------- -->
+                <!-- Job Card 3 -->
+                <div class="bg-white px-6 py-6 rounded-xl shadow-sm">
+                    <div class="flex items-start justify-between">
+                        <div class="flex-1">
+                            <h3 class="text-lg font-bold text-[#0b2e6b]">DataViz Solutions</h3>
+                            <p class="text-gray-500 mb-2">Data Visualization Specialist</p>
+                            <p class="text-sm text-gray-400 mb-3">Boston, MA • Full-time • $125,000 - $165,000</p>
+                            <span
+                                class="inline-block bg-indigo-50 text-indigo-900 text-xs font-semibold px-3 py-1.5 rounded-sm mb-3">NOT
+                                APPLIED</span>
+                            <p class="text-sm text-gray-600 mb-4">Transform complex data into compelling visualizations.
+                                Required skills: D3.js, React, and strong analytical thinking.
+                            </p>
+                            <div class="flex gap-3">
+                                <button
+                                    class="btn btn-sm bg-white border-emerald-400 text-emerald-500 rounded-sm font-semibold">INTERVIEW</button>
+                                <button
+                                    class="btn btn-sm bg-white border-red-400 text-red-500 rounded-sm font-semibold">REJECTED</button>
+                            </div>
+                        </div>
+
+                        <button
+                            class="p-2 text-[#080808]/70 hover:text-red-500 hover:bg-red-50 rounded-lg cursor-pointer">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+
+                    </div>
+                </div>
+
+                <!-- ------------------------------------- -->
+                <!-- Job Card 4 -->
+                <div class="bg-white px-6 py-6  rounded-xl shadow-sm">
+                    <div class="flex items-start justify-between">
+                        <div class="flex-1">
+                            <h3 class="text-lg font-bold text-[#0b2e6b]">CloudFirst Inc</h3>
+                            <p class="text-gray-500 mb-2">Backend Developer</p>
+                            <p class="text-sm text-gray-400 mb-3">Los Angeles, CA &nbsp;•&nbsp; Part-time &nbsp;•&nbsp;
+                                $80,000 - $120,000</p>
+                            <span
+                                class="inline-block bg-indigo-50 text-indigo-900 text-xs font-semibold px-3 py-1.5 rounded-sm mb-3">NOT
+                                APPLIED</span>
+                            <p class="text-sm text-gray-600 mb-4">Design and maintain scalable backend systems using
+                                Python and AWS. Work with modern DevOps practices and cloud infrastructure.</p>
+                            <div class="flex gap-3">
+                                <button
+                                    class="btn btn-sm bg-white border-emerald-400 text-emerald-500 rounded-sm font-semibold">INTERVIEW</button>
+                                <button
+                                    class="btn btn-sm bg-white border-red-400 text-red-500 rounded-sm font-semibold">REJECTED</button>
+                            </div>
+                        </div>
+
+                        <button
+                            class="p-2 text-[#080808]/70 hover:text-red-500 hover:bg-red-50 rounded-lg cursor-pointer">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+
+                    </div>
+                </div>
+                <!-- ------------------------------------- -->
+                <!-- Job Card 5 -->
+                <div class="bg-white px-6 py-6 rounded-xl shadow-sm">
+                    <div class="flex items-start justify-between">
+                        <div class="flex-1">
+                            <h3 class="text-lg font-bold text-[#0b2e6b]">Innovation Labs</h3>
+                            <p class="text-gray-500 mb-2">UI/UX Engineer</p>
+                            <p class="text-sm text-gray-400 mb-3">Remote &nbsp;•&nbsp; Full-time &nbsp;•&nbsp; $130,000
+                                -
+                                $175,000</p>
+                            <span
+                                class="inline-block bg-indigo-50 text-indigo-900 text-xs font-semibold px-3 py-1.5 rounded-sm mb-3">NOT
+                                APPLIED</span>
+                            <p class="text-sm text-gray-600 mb-4">Build cross-platform mobile applications using React
+                                Native. Work on products used by millions of users worldwide.</p>
+                            <div class="flex gap-3">
+                                <button
+                                    class="btn btn-sm bg-white border-emerald-400 text-emerald-500 rounded-sm font-semibold">INTERVIEW</button>
+                                <button
+                                    class="btn btn-sm bg-white border-red-400 text-red-500 rounded-sm font-semibold">REJECTED</button>
+                            </div>
+                        </div>
+
+                        <button
+                            class="p-2 text-[#080808]/70 hover:text-red-500 hover:bg-red-50 rounded-lg cursor-pointer">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+
+                    </div>
+                </div>
+
+                <!-- ------------------------------------- -->
+                <!-- Job Card 6 -->
+                <div class="bg-white px-6 py-6  rounded-xl shadow-sm">
+                    <div class="flex items-start justify-between">
+                        <div class="flex-1">
+                            <h3 class="text-lg font-bold text-[#0b2e6b]">MegaCorp Solutions</h3>
+                            <p class="text-gray-500 mb-2">JavaScript Developer</p>
+                            <p class="text-sm text-gray-400 mb-3">Los Angeles, CA &nbsp;•&nbsp; Part-time &nbsp;•&nbsp;
+                                $80,000 - $120,000</p>
+                            <span
+                                class="inline-block bg-indigo-50 text-indigo-900 text-xs font-semibold px-3 py-1.5 rounded-sm mb-3">NOT
+                                APPLIED</span>
+                            <p class="text-sm text-gray-600 mb-4">Create stunning web experiences for high-profile
+                                clients.
+                                Must have portfolio and experience with modern web design trends.</p>
+                            <div class="flex gap-3">
+                                <button
+                                    class="btn btn-sm bg-white border-emerald-400 text-emerald-500 rounded-sm font-semibold">INTERVIEW</button>
+                                <button
+                                    class="btn btn-sm bg-white border-red-400 text-red-500 rounded-sm font-semibold">REJECTED</button>
+                            </div>
+                        </div>
+
+                        <button
+                            class="p-2 text-[#080808]/70 hover:text-red-500 hover:bg-red-50 rounded-lg cursor-pointer">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+
+                    </div>
+                </div>
+                <!-- ------------------------------------- -->
+                <!-- Job Card 7 -->
+                <div class="bg-white px-6 py-6 rounded-xl shadow-sm">
+                    <div class="flex items-start justify-between">
+                        <div class="flex-1">
+                            <h3 class="text-lg font-bold text-[#0b2e6b]">StartupXYZ</h3>
+                            <p class="text-gray-500 mb-2">Full Stack Engineer</p>
+                            <p class="text-sm text-gray-400 mb-3">Remote &nbsp;•&nbsp; Full-time &nbsp;•&nbsp; $130,000
+                                -
+                                $175,000</p>
+                            <span
+                                class="inline-block bg-indigo-50 text-indigo-900 text-xs font-semibold px-3 py-1.5 rounded-sm mb-3">NOT
+                                APPLIED</span>
+                            <p class="text-sm text-gray-600 mb-4">Build cross-platform mobile applications using React
+                                Native. Work on products used by millions of users worldwide.</p>
+                            <div class="flex gap-3">
+                                <button
+                                    class="btn btn-sm bg-white border-emerald-400 text-emerald-500 rounded-sm font-semibold">INTERVIEW</button>
+                                <button
+                                    class="btn btn-sm bg-white border-red-400 text-red-500 rounded-sm font-semibold">REJECTED</button>
+                            </div>
+                        </div>
+
+                        <button
+                            class="p-2 text-[#080808]/70 hover:text-red-500 hover:bg-red-50 rounded-lg cursor-pointer">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+
+                    </div>
+                </div>
+
+                <!-- ------------------------------------- -->
+                <!-- Job Card 8 -->
+                <div class="bg-white px-6 py-6  rounded-xl shadow-sm">
+                    <div class="flex items-start justify-between">
+                        <div class="flex-1">
+                            <h3 class="text-lg font-bold text-[#0b2e6b]">TechCorp Industries</h3>
+                            <p class="text-gray-500 mb-2">Senior Frontend Developer</p>
+                            <p class="text-sm text-gray-400 mb-3">Los Angeles, CA &nbsp;•&nbsp; Part-time &nbsp;•&nbsp;
+                                $80,000 - $120,000</p>
+                            <span
+                                class="inline-block bg-indigo-50 text-indigo-900 text-xs font-semibold px-3 py-1.5 rounded-sm mb-3">NOT
+                                APPLIED</span>
+                            <p class="text-sm text-gray-600 mb-4">Create stunning web experiences for high-profile
+                                clients.
+                                Must have portfolio and experience with modern web design trends.</p>
+                            <div class="flex gap-3">
+                                <button
+                                    class="btn btn-sm bg-white border-emerald-400 text-emerald-500 rounded-sm font-semibold">INTERVIEW</button>
+                                <button
+                                    class="btn btn-sm bg-white border-red-400 text-red-500 rounded-sm font-semibold">REJECTED</button>
+                            </div>
+                        </div>
+
+                        <button
+                            class="p-2 text-[#080808]/70 hover:text-red-500 hover:bg-red-50 rounded-lg cursor-pointer">
+                            <i class="fa-solid fa-trash-can"></i>
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+            <!-- END Job Cards -->
+            <!-- --------------------------- -->
+
+        </div>
+    </div>
+
+</body>
+
+</html>
