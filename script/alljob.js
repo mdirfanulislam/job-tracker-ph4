@@ -88,23 +88,6 @@ function showInRejected(job) {
     document.getElementById('rejectJobList').prepend(li);
 }
 
-
-deleteBtn.forEach(btn => {
-    btn.addEventListener('click', (e) => {
-        e.target.closest('li').remove();
-        const totalJob = document.getElementById('totalJob');
-        let totalJobCount = parseInt(totalJob.innerText);
-        totalJobCount -= 1;
-        totalJob.innerText = totalJobCount;
-
-        document.getElementById('availableJob').innerText = totalJobCount;
-
-        if (totalJobCount === 0) {
-            document.getElementById('noJobInTotal').classList.remove('hidden');
-        }
-    });
-});
-
 function disableNoJobS() {
     if (parseInt(document.getElementById('totalJob').innerText) > 0) {
         document.getElementById('noJobInTotal').classList.add('hidden');
@@ -131,3 +114,51 @@ function disableNoJobSect() {
         document.getElementById('noJobInTotal').classList.remove('hidden');
     }
 }
+
+deleteBtn.forEach(btn => {
+    btn.addEventListener('click', (e) => {
+        e.target.closest('li').remove();
+        const totalJob = document.getElementById('totalJob');
+        let totalJobCount = parseInt(totalJob.innerText);
+        totalJobCount -= 1;
+        totalJob.innerText = totalJobCount;
+
+        document.getElementById('availableJob').innerText = totalJobCount;
+
+        if (totalJobCount <= 0) {
+            document.getElementById('noJobInTotal').classList.remove('hidden');
+        }
+    });
+});
+
+document.getElementById('interviewJobList').addEventListener('click', (e) => {
+    e.preventDefault();
+    const btn = e.target.closest('#deleteBtn');
+    if (!btn) return;
+
+    const li = btn.closest('li');
+    li.remove();
+
+    interviews.length--;
+    if (interviews.length <= 0) {
+        document.getElementById('noJobInTotal').classList.remove('hidden');
+    }
+
+    document.getElementById('totalInterview').innerText = interviews.length;
+});
+
+document.getElementById('rejectJobList').addEventListener('click', (e) => {
+    e.preventDefault();
+    const btn = e.target.closest('#deleteBtn');
+    if (!btn) return;
+
+    const li = btn.closest('li');
+    li.remove();
+
+    rejected.length--;
+    if (rejected.length <= 0) {
+        document.getElementById('noJobInTotal').classList.remove('hidden');
+    }
+
+    document.getElementById('totalReject').innerText = rejected.length;
+});
